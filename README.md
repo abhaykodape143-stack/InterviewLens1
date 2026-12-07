@@ -10,7 +10,7 @@ Needs Node 18+ and MongoDB (local, or a free Atlas cluster).
 ```bash
 # 1. API
 cd server
-cp .env.example .env      # fill GEMINI_API_KEY, JWT_SECRET , MONGO_URI
+cp .env.example .env      # fill GEMINI_API_KEY, JWT_SECRET , MONGO_URI 
 npm install
 npm run dev               # http://localhost:5000
  
