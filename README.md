@@ -13,7 +13,7 @@ cd server
 cp .env.example .env      # fill GEMINI_API_KEY, JWT_SECRET , MONGO_URI
 npm install
 npm run dev               # http://localhost:5000
-
+ 
 # 2. Client (new terminal)
 cd client
 npm install
